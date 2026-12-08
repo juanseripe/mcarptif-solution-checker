@@ -1,0 +1,101 @@
+NAME : mval8C.dat
+NODES : 33
+REQ_EDGES : 28
+NOREQ_EDGES : 3
+REQ_ARCS : 55
+NOREQ_ARCS : 0
+CAPACITY : 65
+DUMPING_COST : 0
+MAX_TRIP : 80
+LIST_REQ_EDGES : 
+(1,2)  serv_cost 4.0  trav_cost 4.0  demand 9.0
+(1,5)  serv_cost 3.0  trav_cost 3.0  demand 7.0
+(1,8)  serv_cost 7.0  trav_cost 7.0  demand 10.0
+(1,9)  serv_cost 10.0  trav_cost 10.0  demand 16.0
+(3,10)  serv_cost 6.0  trav_cost 6.0  demand 12.0
+(4,6)  serv_cost 3.0  trav_cost 3.0  demand 8.0
+(5,8)  serv_cost 8.0  trav_cost 8.0  demand 11.0
+(7,8)  serv_cost 8.0  trav_cost 8.0  demand 9.0
+(8,9)  serv_cost 7.0  trav_cost 7.0  demand 18.0
+(10,15)  serv_cost 5.0  trav_cost 5.0  demand 7.0
+(10,19)  serv_cost 10.0  trav_cost 10.0  demand 12.0
+(11,20)  serv_cost 10.0  trav_cost 10.0  demand 13.0
+(12,13)  serv_cost 3.0  trav_cost 3.0  demand 6.0
+(14,15)  serv_cost 9.0  trav_cost 9.0  demand 10.0
+(15,19)  serv_cost 7.0  trav_cost 7.0  demand 11.0
+(16,17)  serv_cost 9.0  trav_cost 9.0  demand 13.0
+(16,21)  serv_cost 7.0  trav_cost 7.0  demand 8.0
+(17,18)  serv_cost 5.0  trav_cost 5.0  demand 10.0
+(17,22)  serv_cost 5.0  trav_cost 5.0  demand 6.0
+(18,19)  serv_cost 2.0  trav_cost 2.0  demand 6.0
+(20,24)  serv_cost 2.0  trav_cost 2.0  demand 5.0
+(20,27)  serv_cost 5.0  trav_cost 5.0  demand 8.0
+(21,28)  serv_cost 5.0  trav_cost 5.0  demand 8.0
+(22,25)  serv_cost 2.0  trav_cost 2.0  demand 6.0
+(24,27)  serv_cost 5.0  trav_cost 5.0  demand 9.0
+(24,28)  serv_cost 2.0  trav_cost 2.0  demand 6.0
+(26,30)  serv_cost 3.0  trav_cost 3.0  demand 4.0
+(27,28)  serv_cost 10.0  trav_cost 10.0  demand 11.0
+LIST_NOREQ_EDGES : 
+(15,31)  trav_cost 0
+(30,32)  trav_cost 0
+(0,1)  trav_cost 0
+LIST_REQ_ARCS : 
+(2,3)  serv_cost 3.0  trav_cost 3.0  demand 3.0
+(2,9)  serv_cost 5.0  trav_cost 5.0  demand 4.0
+(3,2)  serv_cost 3.0  trav_cost 3.0  demand 3.0
+(4,5)  serv_cost 5.0  trav_cost 5.0  demand 11.0
+(4,7)  serv_cost 1.0  trav_cost 1.0  demand 2.0
+(6,7)  serv_cost 3.0  trav_cost 3.0  demand 3.0
+(6,11)  serv_cost 7.0  trav_cost 7.0  demand 10.0
+(7,4)  serv_cost 1.0  trav_cost 1.0  demand 2.0
+(7,6)  serv_cost 3.0  trav_cost 3.0  demand 3.0
+(7,12)  serv_cost 8.0  trav_cost 8.0  demand 11.0
+(8,13)  serv_cost 6.0  trav_cost 6.0  demand 5.0
+(8,14)  serv_cost 7.0  trav_cost 7.0  demand 6.0
+(9,2)  serv_cost 5.0  trav_cost 5.0  demand 4.0
+(9,10)  serv_cost 3.0  trav_cost 3.0  demand 5.0
+(9,15)  serv_cost 3.0  trav_cost 3.0  demand 4.0
+(10,9)  serv_cost 3.0  trav_cost 3.0  demand 5.0
+(11,12)  serv_cost 5.0  trav_cost 5.0  demand 3.0
+(11,16)  serv_cost 5.0  trav_cost 5.0  demand 6.0
+(12,11)  serv_cost 5.0  trav_cost 5.0  demand 4.0
+(12,16)  serv_cost 6.0  trav_cost 6.0  demand 4.0
+(13,8)  serv_cost 6.0  trav_cost 6.0  demand 5.0
+(13,16)  serv_cost 8.0  trav_cost 8.0  demand 5.0
+(14,8)  serv_cost 7.0  trav_cost 7.0  demand 6.0
+(14,13)  serv_cost 5.0  trav_cost 5.0  demand 8.0
+(14,17)  serv_cost 4.0  trav_cost 4.0  demand 4.0
+(15,8)  serv_cost 10.0  trav_cost 10.0  demand 16.0
+(15,9)  serv_cost 3.0  trav_cost 3.0  demand 4.0
+(16,11)  serv_cost 5.0  trav_cost 5.0  demand 6.0
+(16,12)  serv_cost 6.0  trav_cost 6.0  demand 5.0
+(16,13)  serv_cost 8.0  trav_cost 8.0  demand 5.0
+(17,13)  serv_cost 7.0  trav_cost 7.0  demand 12.0
+(17,14)  serv_cost 4.0  trav_cost 4.0  demand 4.0
+(18,15)  serv_cost 3.0  trav_cost 3.0  demand 7.0
+(20,16)  serv_cost 3.0  trav_cost 3.0  demand 5.0
+(20,21)  serv_cost 7.0  trav_cost 7.0  demand 4.0
+(21,20)  serv_cost 7.0  trav_cost 7.0  demand 5.0
+(21,22)  serv_cost 5.0  trav_cost 5.0  demand 3.0
+(21,24)  serv_cost 5.0  trav_cost 5.0  demand 6.0
+(21,29)  serv_cost 8.0  trav_cost 8.0  demand 5.0
+(22,21)  serv_cost 5.0  trav_cost 5.0  demand 4.0
+(22,29)  serv_cost 4.0  trav_cost 4.0  demand 3.0
+(23,18)  serv_cost 3.0  trav_cost 3.0  demand 7.0
+(23,22)  serv_cost 10.0  trav_cost 10.0  demand 12.0
+(25,29)  serv_cost 3.0  trav_cost 3.0  demand 5.0
+(25,30)  serv_cost 1.0  trav_cost 1.0  demand 2.0
+(26,18)  serv_cost 9.0  trav_cost 9.0  demand 12.0
+(26,23)  serv_cost 7.0  trav_cost 7.0  demand 10.0
+(28,29)  serv_cost 7.0  trav_cost 7.0  demand 5.0
+(29,21)  serv_cost 8.0  trav_cost 8.0  demand 5.0
+(29,22)  serv_cost 4.0  trav_cost 4.0  demand 4.0
+(29,28)  serv_cost 7.0  trav_cost 7.0  demand 5.0
+(29,30)  serv_cost 6.0  trav_cost 6.0  demand 6.0
+(30,23)  serv_cost 3.0  trav_cost 3.0  demand 5.0
+(30,25)  serv_cost 1.0  trav_cost 1.0  demand 2.0
+(30,29)  serv_cost 6.0  trav_cost 6.0  demand 7.0
+LIST_NOREQ_ARCS : 
+DEPOT : 0
+DUMPING_SITES : 31,32

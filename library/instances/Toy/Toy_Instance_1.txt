@@ -1,0 +1,41 @@
+NAME : BHW3
+NODES : 16
+REQ_EDGES : 10
+NOREQ_EDGES : 6
+REQ_ARCS : 5
+NOREQ_ARCS : 5
+CAPACITY : 35
+DUMPING_COST : 0
+MAX_TRIP : 300
+LIST_REQ_EDGES : 
+(1,3)  serv_cost 19.0  trav_cost 7.0  demand 12.0
+(2,6)  serv_cost 16.0  trav_cost 8.0  demand 8.0
+(3,6)  serv_cost 14.0  trav_cost 11.0  demand 3.0
+(4,11)  serv_cost 46.0  trav_cost 30.0  demand 16.0
+(5,10)  serv_cost 14.0  trav_cost 3.0  demand 11.0
+(6,10)  serv_cost 27.0  trav_cost 13.0  demand 14.0
+(8,9)  serv_cost 19.0  trav_cost 18.0  demand 1.0
+(8,12)  serv_cost 26.0  trav_cost 21.0  demand 5.0
+(11,13)  serv_cost 13.0  trav_cost 12.0  demand 1.0
+(12,13)  serv_cost 28.0  trav_cost 14.0  demand 14.0
+LIST_NOREQ_EDGES : 
+(2,7)  trav_cost 9.0
+(4,5)  trav_cost 11.0
+(6,12)  trav_cost 17.0
+(7,14)  trav_cost 0.0
+(11,15)  trav_cost 0.0
+(0,1)  trav_cost 0.0
+LIST_REQ_ARCS : 
+(5,1)  serv_cost 20.0  trav_cost 19.0  demand 1.0
+(2,3)  serv_cost 29.0  trav_cost 16.0  demand 13.0
+(4,10)  serv_cost 34.0  trav_cost 26.0  demand 8.0
+(11,12)  serv_cost 34.0  trav_cost 19.0  demand 15.0
+(13,9)  serv_cost 17.0  trav_cost 8.0  demand 9.0
+LIST_NOREQ_ARCS : 
+(1,2)  trav_cost 5.0
+(1,4)  trav_cost 10.0
+(2,8)  trav_cost 14.0
+(7,9)  trav_cost 30.0
+(10,11)  trav_cost 15.0
+DEPOT : 0
+DUMPING_SITES : 14,15

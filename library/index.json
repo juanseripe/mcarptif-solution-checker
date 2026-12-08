@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "id": "mval_IF_minL/mval1A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval1A_IF",
+      "file": "instances/mval_IF_minL/mval1A_IF.txt",
+      "sha256": "e71783c82ef37e6f12a241f1bca97d50af8d639f3e01163f06fa90e89816fc3b",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval1B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval1B_IF",
+      "file": "instances/mval_IF_minL/mval1B_IF.txt",
+      "sha256": "3d12e303ac0392e6bde620f5e51f85e8ec4084ca8a28fbaad469aed2af5a00b1",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval1C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval1C_IF",
+      "file": "instances/mval_IF_minL/mval1C_IF.txt",
+      "sha256": "aae7bac0ce02ff6fb0c31f90a671a01c61860e5fadb00f3db26b97d13d17659f",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval2A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval2A_IF",
+      "file": "instances/mval_IF_minL/mval2A_IF.txt",
+      "sha256": "9c704acd500966fd5f9fb0db7736d9aefa0731527c9a864b6b0b13b3186e527b",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval2B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval2B_IF",
+      "file": "instances/mval_IF_minL/mval2B_IF.txt",
+      "sha256": "f4df75a6da80c90a1f6e87e66da3d8f8dd57cc24080bf62132c44566ea0c12ac",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval2C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval2C_IF",
+      "file": "instances/mval_IF_minL/mval2C_IF.txt",
+      "sha256": "fe2926006c7b2a36e45c9d78388ca8c0c7a60b798f1253edaee23af685b7a141",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval3A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval3A_IF",
+      "file": "instances/mval_IF_minL/mval3A_IF.txt",
+      "sha256": "b417e0af47669fa06e957abdd9c4f6e70195cf888727d882facb3f2520e2964d",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval3B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval3B_IF",
+      "file": "instances/mval_IF_minL/mval3B_IF.txt",
+      "sha256": "349fbcc043c91ddbc39db8ad8223cc537ec7a344df50e9d0628b95f559d226de",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval3C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval3C_IF",
+      "file": "instances/mval_IF_minL/mval3C_IF.txt",
+      "sha256": "12cb9ba38235a2f101345b1c3a9cc565f6d2ef3c811e02a0d08313b2be7bae91",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval4A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval4A_IF",
+      "file": "instances/mval_IF_minL/mval4A_IF.txt",
+      "sha256": "37b6709b276fe42cf33feab34b2fd3fc5051ba2affc32a377c02ab580f1bba16",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval4B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval4B_IF",
+      "file": "instances/mval_IF_minL/mval4B_IF.txt",
+      "sha256": "93e8ddd364e141a588ae22608cab86c7fe0a87eb4358a775558d36d44e4d219a",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval4C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval4C_IF",
+      "file": "instances/mval_IF_minL/mval4C_IF.txt",
+      "sha256": "b9aa93c268cdc56b37047255e9e4f987e067fc8658a571766a6cff659c176558",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval4D_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval4D_IF",
+      "file": "instances/mval_IF_minL/mval4D_IF.txt",
+      "sha256": "65076107394430918576b0982f72fda9c1a475aaefcd87d8a438865c1fc00cec",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval5A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval5A_IF",
+      "file": "instances/mval_IF_minL/mval5A_IF.txt",
+      "sha256": "a278b018bfd2576883693926028c5869d29432f806b2e6e379555a5e074911e1",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval5B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval5B_IF",
+      "file": "instances/mval_IF_minL/mval5B_IF.txt",
+      "sha256": "f64a121e1db99ad7453d75ca78968e9fb611f8564a51185ef11ce4cc17cfc5d2",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval5C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval5C_IF",
+      "file": "instances/mval_IF_minL/mval5C_IF.txt",
+      "sha256": "f4d38f6904413274b5b6df0d8cc3582f9a9e45ef64dd9c12623066be62bf75c5",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval5D_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval5D_IF",
+      "file": "instances/mval_IF_minL/mval5D_IF.txt",
+      "sha256": "05a84489addee856a67ada5e1743e3db95e54596942625ebf3bf07bf44f40fde",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval6A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval6A_IF",
+      "file": "instances/mval_IF_minL/mval6A_IF.txt",
+      "sha256": "ee65c9f2353af4d86d19ebf26f173ea868506332905c0169483aeb4ad1258861",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval6B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval6B_IF",
+      "file": "instances/mval_IF_minL/mval6B_IF.txt",
+      "sha256": "fad852ca34287acfde2b1f3f72120bb9c205e6d99b37d98b46f55701b1c744d5",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval6C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval6C_IF",
+      "file": "instances/mval_IF_minL/mval6C_IF.txt",
+      "sha256": "ba6006dc939a580024b8f7d2b3773e5d74a90f5fdd23d8631776490a4c7b9a2f",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval7A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval7A_IF",
+      "file": "instances/mval_IF_minL/mval7A_IF.txt",
+      "sha256": "7f3ef60917e32924f6209675a705fe1d63ba2474b8bdcbce7ef6b40e201fd0eb",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval7B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval7B_IF",
+      "file": "instances/mval_IF_minL/mval7B_IF.txt",
+      "sha256": "d793d42383dc03cbff88a88387e215f0b163f2932e7a36174aa3bdd47181ed5e",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval7C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval7C_IF",
+      "file": "instances/mval_IF_minL/mval7C_IF.txt",
+      "sha256": "d945f06514614ae9b068dea147bff710cdb2c0bdf88a2b7f7f0ef2a9d05bfec5",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval8A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval8A_IF",
+      "file": "instances/mval_IF_minL/mval8A_IF.txt",
+      "sha256": "36c78399d9df82aa7571e96d6f17206d9c5762398681a51fef917312c1b9d731",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval8B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval8B_IF",
+      "file": "instances/mval_IF_minL/mval8B_IF.txt",
+      "sha256": "f2c3a410a6765b35249a56cb071ecba3611b8a579e11bec475b33a5876865a62",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval8C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval8C_IF",
+      "file": "instances/mval_IF_minL/mval8C_IF.txt",
+      "sha256": "50ada51ab1710a523d76b6071605641708f7f3914e557eb631ac54787a241131",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval9A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval9A_IF",
+      "file": "instances/mval_IF_minL/mval9A_IF.txt",
+      "sha256": "e837f3f34992959279b876d315e33f1e0cc69b22e088114c6b94c2bccd883485",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval9B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval9B_IF",
+      "file": "instances/mval_IF_minL/mval9B_IF.txt",
+      "sha256": "fc225a69e40334b7aae422b9268e7e520e0c6afad1c2a3553b3832a278481e59",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval9C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval9C_IF",
+      "file": "instances/mval_IF_minL/mval9C_IF.txt",
+      "sha256": "17f6f03caaba0f504ff0db4d83a5d0110b92d5a7d6e93e75d0c37a050f342d21",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval9D_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval9D_IF",
+      "file": "instances/mval_IF_minL/mval9D_IF.txt",
+      "sha256": "08f297b82ef45a88e05973e1e7a37b2a1948c9478588c5a68e4dd4f1ebab82b9",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval10A_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval10A_IF",
+      "file": "instances/mval_IF_minL/mval10A_IF.txt",
+      "sha256": "7d1fa40e7baf463be1b9ea9d13b6d7c15d863fe8e2886012b525ced3875394ce",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval10B_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval10B_IF",
+      "file": "instances/mval_IF_minL/mval10B_IF.txt",
+      "sha256": "173e7863cf8ee3cbd2451b28278be0a9a43843b13120be5e2cbce3a85ad91818",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval10C_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval10C_IF",
+      "file": "instances/mval_IF_minL/mval10C_IF.txt",
+      "sha256": "cb0e27c5a24c68a39164d92926886730de74e442e74a8855d172aa2b8ddd8a0a",
+      "fleet_limit": null
+    },
+    {
+      "id": "mval_IF_minL/mval10D_IF",
+      "benchmark": "mval_IF_minL",
+      "name": "mval10D_IF",
+      "file": "instances/mval_IF_minL/mval10D_IF.txt",
+      "sha256": "6211c70f866f9a724e8c517f1961636129b9b1e80e096c7c735cf061a3008a70",
+      "fleet_limit": null
+    },
+    {
+      "id": "Toy/Toy_Instance_1",
+      "benchmark": "Toy",
+      "name": "Toy_Instance_1",
+      "file": "instances/Toy/Toy_Instance_1.txt",
+      "sha256": "80c3f23a927474fca19ba3181ce7debc3f47668d84822bdddc10278b5b99d34a",
+      "fleet_limit": null
+    }
+  ],
+  "solutions": [
+    {
+      "instance_id": "bccm_IF/val1A_IF",
+      "method": "DP_ng_main",
+      "objective": 229.0,
+      "file": "solutions/bccm_IF/val1A_IF_solution.json",
+      "sha256": "85216bb9b7c9b1450669964c2a802a7322d3062d68d6eb53e2aed2d71a0b57a5"
+    },
+    {
+      "instance_id": "bccm_IF/val1B_IF",
+      "method": "DP_ng_main",
+      "objective": 229.0,
+      "file": "solutions/bccm_IF/val1B_IF_solution.json",
+      "sha256": "bb2e863c7762239d7e2aeef7cc3d9aee013f27f5fd606674616f15039562fb0f"
+    },
+    {
+      "instance_id": "bccm_IF/val1C_IF",
+      "method": "DP_ng_main",
+      "objective": 259.0,
+      "file": "solutions/bccm_IF/val1C_IF_solution.json",
+      "sha256": "58494804d12cedb2e423a49616aa77246725a966c78df92f67dd3ea6181cca14"
+    },
+    {
+      "instance_id": "bccm_IF/val2A_IF",
+      "method": "DP_ng_main",
+      "objective": 434.0,
+      "file": "solutions/bccm_IF/val2A_IF_solution.json",
+      "sha256": "caefda4ac6bacbccdf3ac21f6b33309c7be6db074bb52ce643d84f828fdd4fbd"
+    },
+    {
+      "instance_id": "bccm_IF/val2B_IF",
+      "method": "DP_ng_main",
+      "objective": 434.0,
+      "file": "solutions/bccm_IF/val2B_IF_solution.json",
+      "sha256": "58151605893b1527f22de5ff15af74a20996e992ca7061ed0ac99d01e50c342a"
+    },
+    {
+      "instance_id": "bccm_IF/val2C_IF",
+      "method": "DP_ng_main",
+      "objective": 488.0,
+      "file": "solutions/bccm_IF/val2C_IF_solution.json",
+      "sha256": "7c2a8f52372ec05d806dd9b47560fb9df934366a41ea11862ed9c8274238d44e"
+    },
+    {
+      "instance_id": "bccm_IF/val3A_IF",
+      "method": "DP_ng_main",
+      "objective": 120.0,
+      "file": "solutions/bccm_IF/val3A_IF_solution.json",
+      "sha256": "73099e3c0a034ea086ce68ed850edba00b4a18394fad613cc9fdd0a0b49f8676"
+    },
+    {
+      "instance_id": "bccm_IF/val3B_IF",
+      "method": "DP_ng_main",
+      "objective": 120.0,
+      "file": "solutions/bccm_IF/val3B_IF_solution.json",
+      "sha256": "a58d69035734ae02cb001f896cd9e00055615d3f6c63f81f988ad4eb9063bd25"
+    },
+    {
+      "instance_id": "bccm_IF/val3C_IF",
+      "method": "DP_ng_main",
+      "objective": 126.0,
+      "file": "solutions/bccm_IF/val3C_IF_solution.json",
+      "sha256": "fc53a513913ec35cea0e381d2b62cd84b899b4dd1ef80e87b627b70805520554"
+    },
+    {
+      "instance_id": "bccm_IF/val4A_IF",
+      "method": "DP_ng_main",
+      "objective": 540.0,
+      "file": "solutions/bccm_IF/val4A_IF_solution.json",
+      "sha256": "31cdaaed3cdbd9c36f786e76bc66f3a96572e358fa04679bc7ba65d984b4031d"
+    },
+    {
+      "instance_id": "bccm_IF/val4B_IF",
+      "method": "DP_ng_main",
+      "objective": 540.0,
+      "file": "solutions/bccm_IF/val4B_IF_solution.json",
+      "sha256": "68e14ee718a42b25cbae5eddd797ea002baa63dd8d3f9d123411e892d9524eda"
+    },
+    {
+      "instance_id": "bccm_IF/val4C_IF",
+      "method": "DP_ng_main",
+      "objective": 538.0,
+      "file": "solutions/bccm_IF/val4C_IF_solution.json",
+      "sha256": "584f70457408f0e54ef75cc3c25dbce0bcfd038ce499f2381ec04d28dc9b14df"
+    },
+    {
+      "instance_id": "bccm_IF/val4D_IF",
+      "method": "DP_ng_main",
+      "objective": 538.0,
+      "file": "solutions/bccm_IF/val4D_IF_solution.json",
+      "sha256": "fc088f7c3cbf6724ad96d6a1cfbc6e4ef882bb52a37b4cd2ba5d9e2ad8eed0f7"
+    },
+    {
+      "instance_id": "bccm_IF/val5A_IF",
+      "method": "DP_ng_main",
+      "objective": 879.0,
+      "file": "solutions/bccm_IF/val5A_IF_solution.json",
+      "sha256": "856b02ffb2fe04322a43374f423cce6db6aabcbf198035cd456f8b1bc1c8b0a1"
+    },
+    {
+      "instance_id": "bccm_IF/val5B_IF",
+      "method": "DP_ng_main",
+      "objective": 879.0,
+      "file": "solutions/bccm_IF/val5B_IF_solution.json",
+      "sha256": "b18bd53be54fcf86f7dffc0016ecad4002beb911f3bad2841c9098b70db56237"
+    },
+    {
+      "instance_id": "bccm_IF/val5C_IF",
+      "method": "DP_ng_main",
+      "objective": 879.0,
+      "file": "solutions/bccm_IF/val5C_IF_solution.json",
+      "sha256": "adc39bdc7db0f0d6eedf7757acf2677338c5aa2a2a00559dbc73c8ce8e136bc8"
+    },
+    {
+      "instance_id": "bccm_IF/val5D_IF",
+      "method": "DP_ng_main",
+      "objective": 879.0,
+      "file": "solutions/bccm_IF/val5D_IF_solution.json",
+      "sha256": "513c0578a8d2232eae8c9afa5ccb75460a000a60dac7a852cec5ca3f19c91853"
+    },
+    {
+      "instance_id": "bccm_IF/val6A_IF",
+      "method": "DP_ng_main",
+      "objective": 343.0,
+      "file": "solutions/bccm_IF/val6A_IF_solution.json",
+      "sha256": "926e184b43aeeb8a96d9c8148d1c4b783b8b7769f5f78f967b3296622e82c3d7"
+    },
+    {
+      "instance_id": "bccm_IF/val6B_IF",
+      "method": "DP_ng_main",
+      "objective": 343.0,
+      "file": "solutions/bccm_IF/val6B_IF_solution.json",
+      "sha256": "84589d668fe058136818a7ed8e96c08b9f0ed58e66255ce054de9e1cd94b2f0a"
+    },
+    {
+      "instance_id": "bccm_IF/val6C_IF",
+      "method": "DP_ng_main",
+      "objective": 367.0,
+      "file": "solutions/bccm_IF/val6C_IF_solution.json",
+      "sha256": "0ea571ff7b78b46e073361de173c627ddc730fdda1633bb120127dea3cb9e4e6"
+    },
+    {
+      "instance_id": "bccm_IF/val7A_IF",
+      "method": "DP_ng_main",
+      "objective": 444.0,
+      "file": "solutions/bccm_IF/val7A_IF_solution.json",
+      "sha256": "fa38f64851581256f941ef067567bc987d50df2943658d0e4f57659ad8cec8fa"
+    },
+    {
+      "instance_id": "bccm_IF/val7B_IF",
+      "method": "DP_ng_main",
+      "objective": 444.0,
+      "file": "solutions/bccm_IF/val7B_IF_solution.json",
+      "sha256": "859159be12ccb1ea8a985dd38ce48c174c06003cedc2d66c2b81bd76717e62a1"
+    },
+    {
+      "instance_id": "bccm_IF/val7C_IF",
+      "method": "DP_ng_main",
+      "objective": 444.0,
+      "file": "solutions/bccm_IF/val7C_IF_solution.json",
+      "sha256": "79b7f01809e4b736302a5ed28b6a295bf2f249cf0df97cdbe5e79a3deae2a515"
+    },
+    {
+      "instance_id": "bccm_IF/val8A_IF",
+      "method": "DP_kC_main",
+      "objective": 547.0,
+      "file": "solutions/bccm_IF/val8A_IF_solution.json",
+      "sha256": "93fe52479f8bf59e9209a8544ea612f8ad4c653f29885d50fa3a892ddc52e435"
+    },
+    {
+      "instance_id": "bccm_IF/val8B_IF",
+      "method": "DP_kC_main",
+      "objective": 547.0,
+      "file": "solutions/bccm_IF/val8B_IF_solution.json",
+      "sha256": "d740204bb7212f1b2f978425cff4a58e3572408718cc6cf4fdd32a5c4b521746"
+    },
+    {
+      "instance_id": "bccm_IF/val8C_IF",
+      "method": "DP_ng_main",
+      "objective": 547.0,
+      "file": "solutions/bccm_IF/val8C_IF_solution.json",
+      "sha256": "1538b53d06a53178986fed57a6caf9bd1d3d645167b58b94afb5c99fe4251a2d"
+    },
+    {
+      "instance_id": "bccm_IF/val9A_IF",
+      "method": "DP_ng_main",
+      "objective": 546.0,
+      "file": "solutions/bccm_IF/val9A_IF_solution.json",
+      "sha256": "5ce722624f7095760db39284e7958366ad7f32315bca27ab12548e32e46f6fc6"
+    },
+    {
+      "instance_id": "bccm_IF/val9B_IF",
+      "method": "DP_ng_main",
+      "objective": 546.0,
+      "file": "solutions/bccm_IF/val9B_IF_solution.json",
+      "sha256": "e9b5bf025a613c4158d55db95c45b18166ca3158ed268eae6a3912f7af46eb40"
+    },
+    {
+      "instance_id": "bccm_IF/val9C_IF",
+      "method": "DP_ng_main",
+      "objective": 546.0,
+      "file": "solutions/bccm_IF/val9C_IF_solution.json",
+      "sha256": "d8ccf78df8e5ee158e1eb00340d9df555a9cdc5f6d10948884bbb20924883670"
+    },
+    {
+      "instance_id": "bccm_IF/val9D_IF",
+      "method": "DP_ng_main",
+      "objective": 546.0,
+      "file": "solutions/bccm_IF/val9D_IF_solution.json",
+      "sha256": "640a87eb811a876fba954e8e8f671dc43b673542694a4baf0bb3ce6d49477fd5"
+    },
+    {
+      "instance_id": "bccm_IF/val10A_IF",
+      "method": "DP_kC_main",
+      "objective": 641.0,
+      "file": "solutions/bccm_IF/val10A_IF_solution.json",
+      "sha256": "9aab09bf2640d00109596eac42fbab5a2062bada15d3b5da3ae3574477e79d42"
+    },
+    {
+      "instance_id": "bccm_IF/val10B_IF",
+      "method": "DP_ng_main",
+      "objective": 641.0,
+      "file": "solutions/bccm_IF/val10B_IF_solution.json",
+      "sha256": "854fcb9fa09e49cde8354e588b3311fa96e4ba40c226b32624c1dc8f6763f3b3"
+    },
+    {
+      "instance_id": "bccm_IF/val10C_IF",
+      "method": "DP_kC_main",
+      "objective": 641.0,
+      "file": "solutions/bccm_IF/val10C_IF_solution.json",
+      "sha256": "a9f84bc57349c6a253c85240f94534afd50021442a3bc5452ad22e7523e91a91"
+    },
+    {
+      "instance_id": "bccm_IF/val10D_IF",
+      "method": "DP_ng_main",
+      "objective": 641.0,
+      "file": "solutions/bccm_IF/val10D_IF_solution.json",
+      "sha256": "438183dca6a545a343fa9174ca6ae62a4572bd919b67ba266970c9ba34d89ae3"
+    },
+    {
+      "instance_id": "gdb_IF/gdb1_IF",
+      "method": "DP_ng_main",
+      "objective": 345.0,
+      "file": "solutions/gdb_IF/gdb1_IF_solution.json",
+      "sha256": "04c42e7b52f834b7e531dae7688e3bd629e22fff9970ff215121ae26d4aa53a9"
+    },
+    {
+      "instance_id": "gdb_IF/gdb2_IF",
+      "method": "DP_ng_main",
+      "objective": 345.0,
+      "file": "solutions/gdb_IF/gdb2_IF_solution.json",
+      "sha256": "a3fd5dd49ef19b44d0d9647b3da33a9bcccf9eaaa3d624ab6f76df5b94df1f79"
+    },
+    {
+      "instance_id": "gdb_IF/gdb3_IF",
+      "method": "DP_ng_main",
+      "objective": 312.0,
+      "file": "solutions/gdb_IF/gdb3_IF_solution.json",
+      "sha256": "801eb92a66065dbb96004c62b48dc09e050b4b526bdc345211b589262a3b7b2e"
+    },
+    {
+      "instance_id": "gdb_IF/gdb4_IF",
+      "method": "DP_ng_main",
+      "objective": 460.0,
+      "file": "solutions/gdb_IF/gdb4_IF_solution.json",
+      "sha256": "cc5f51ada40c7708e391b70cc4585be1492bea4c564041f3b538b01086259f53"
+    },
+    {
+      "instance_id": "gdb_IF/gdb5_IF",
+      "method": "DP_ng_main",
+      "objective": 586.0,
+      "file": "solutions/gdb_IF/gdb5_IF_solution.json",
+      "sha256": "74d0e76377c45686acb92e29b7f68fd2c80160ca0068a033cdcf28c35a8ca1a8"
+    },
+    {
+      "instance_id": "gdb_IF/gdb6_IF",
+      "method": "DP_ng_main",
+      "objective": 298.0,
+      "file": "solutions/gdb_IF/gdb6_IF_solution.json",
+      "sha256": "721759fe7deef62348a9f615f0fa1d748daabd8bb8966295fb7d9995970dced4"
+    },
+    {
+      "instance_id": "gdb_IF/gdb7_IF",
+      "method": "DP_ng_main",
+      "objective": 371.0,
+      "file": "solutions/gdb_IF/gdb7_IF_solution.json",
+      "sha256": "0030e6d8d77e15bc4c070f80b7bf6c029f4f5a6ab07de4b56b56bbe37cd34941"
+    },
+    {
+      "instance_id": "gdb_IF/gdb8_IF",
+      "method": "DP_ng_main",
+      "objective": 440.0,
+      "file": "solutions/gdb_IF/gdb8_IF_solution.json",
+      "sha256": "cd84cb77c7344422ab3d44e044c91106ec2e9429f71dd8b6471a55a2b3e1b809"
+    },
+    {
+      "instance_id": "gdb_IF/gdb9_IF",
+      "method": "DP_ng_main",
+      "objective": 331.0,
+      "file": "solutions/gdb_IF/gdb9_IF_solution.json",
+      "sha256": "c148f5e00e847ca93e5fe7efa2e003fab5ad95612e35f8fad67bad4808690d04"
+    },
+    {
+      "instance_id": "gdb_IF/gdb10_IF",
+      "method": "DP_ng_main",
+      "objective": 423.0,
+      "file": "solutions/gdb_IF/gdb10_IF_solution.json",
+      "sha256": "c8a38b958fd1cc3bdd867048d3665dfd96adee5d0e446520a652d8d57066fd90"
+    },
+    {
+      "instance_id": "gdb_IF/gdb11_IF",
+      "method": "DP_ng_main",
+      "objective": 567.0,
+      "file": "solutions/gdb_IF/gdb11_IF_solution.json",
+      "sha256": "cc8bc6c0cacb2f380b0caf6c1957a9376492c0556f355e5c34674f37923c6ab3"
+    },
+    {
+      "instance_id": "gdb_IF/gdb12_IF",
+      "method": "DP_ng_main",
+      "objective": 751.0,
+      "file": "solutions/gdb_IF/gdb12_IF_solution.json",
+      "sha256": "4c10f863b20a74ecef4fb67cba71ce8332ea7410581b5332625a1ab68eca83cc"
+    },
+    {
+      "instance_id": "gdb_IF/gdb13_IF",
+      "method": "DP_ng_main",
+      "objective": 594.0,
+      "file": "solutions/gdb_IF/gdb13_IF_solution.json",
+      "sha256": "9281002cd97cabd69b848628c84bf531f046bcfc981a87ac92276196979acc87"
+    },
+    {
+      "instance_id": "gdb_IF/gdb14_IF",
+      "method": "DP_ng_main",
+      "objective": 138.0,
+      "file": "solutions/gdb_IF/gdb14_IF_solution.json",
+      "sha256": "c2f4a951617de009ec48cc15e467d170a950af79886d450cafc9dab094c1ad88"
+    },
+    {
+      "instance_id": "gdb_IF/gdb15_IF",
+      "method": "DP_ng_main",
+      "objective": 60.0,
+      "file": "solutions/gdb_IF/gdb15_IF_solution.json",
+      "sha256": "cbd335b276e411fea91cc187ff0588a66dbc2dfc00f866cb6a72fdd3c8884a55"
+    },
+    {
+      "instance_id": "gdb_IF/gdb16_IF",
+      "method": "DP_ng_main",
+      "objective": 156.0,
+      "file": "solutions/gdb_IF/gdb16_IF_solution.json",
+      "sha256": "ecaee33c4c07725272d30593843b058f666128e0767aef6fb8dc02aa05d34a40"
+    },
+    {
+      "instance_id": "gdb_IF/gdb17_IF",
+      "method": "DP_ng_main",
+      "objective": 97.0,
+      "file": "solutions/gdb_IF/gdb17_IF_solution.json",
+      "sha256": "0cd666d6fbf0c94e782d3721034b2480b86e2a471dc5168087cfb6ba786b81fa"
+    },
+    {
+      "instance_id": "gdb_IF/gdb18_IF",
+      "method": "DP_ng_main",
+      "objective": 216.0,
+      "file": "solutions/gdb_IF/gdb18_IF_solution.json",
+      "sha256": "dbcb875acff867a8ab69acf98e85fe90729d27a4c0c7b5dcf01a447d505775ab"
+    },
+    {
+      "instance_id": "gdb_IF/gdb19_IF",
+      "method": "DP_ng_main",
+      "objective": 83.0,
+      "file": "solutions/gdb_IF/gdb19_IF_solution.json",
+      "sha256": "ff6fb15728dfa61c65f36e259c002b6bcd0d75753e2edc17143e1c05aab0e513"
+    },
+    {
+      "instance_id": "gdb_IF/gdb20_IF",
+      "method": "DP_ng_main",
+      "objective": 179.0,
+      "file": "solutions/gdb_IF/gdb20_IF_solution.json",
+      "sha256": "e1f40cc533fdf5acdfdb7e7b89b72605f53723147387186acd91e2afa85d038b"
+    },
+    {
+      "instance_id": "gdb_IF/gdb21_IF",
+      "method": "DP_ng_main",
+      "objective": 190.0,
+      "file": "solutions/gdb_IF/gdb21_IF_solution.json",
+      "sha256": "87b5285ffe8def69251afd77232e4261c845a8695e1d364f2d0d933dd5bb314b"
+    },
+    {
+      "instance_id": "gdb_IF/gdb22_IF",
+      "method": "DP_ng_main",
+      "objective": 265.0,
+      "file": "solutions/gdb_IF/gdb22_IF_solution.json",
+      "sha256": "17228bf9d25c9e91940e7b6088f8c7bab0b5180a6c55ede62f29bf9a02661b9e"
+    },
+    {
+      "instance_id": "gdb_IF/gdb23_IF",
+      "method": "DP_ng_main",
+      "objective": 273.0,
+      "file": "solutions/gdb_IF/gdb23_IF_solution.json",
+      "sha256": "c7d218acd8ebf84361dedc3632b5a93fd8ff81f31c3dc3afc7a75d25df379f9f"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval1A_IF",
+      "method": "DP_ng_main",
+      "objective": 407.0,
+      "file": "solutions/mval_IF_minL/mval1A_IF_solution.json",
+      "sha256": "7124cfe2a91963f03eb92dd2b77df0d5a610c81b792ac4fd3f5fd8638429fad3"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval1B_IF",
+      "method": "DP_ng_main",
+      "objective": 473.0,
+      "file": "solutions/mval_IF_minL/mval1B_IF_solution.json",
+      "sha256": "31c5c8427fc04a4debb9e6f47dee81377a94d474d75a8e6d88f3e48e42e6786b"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval1C_IF",
+      "method": "DP_ng_main",
+      "objective": 478.0,
+      "file": "solutions/mval_IF_minL/mval1C_IF_solution.json",
+      "sha256": "061b49bf6cb9350fbd340786e087e76878ed3d34a8b76744bc7a2bbd5538c81c"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval2A_IF",
+      "method": "DP_ng_main",
+      "objective": 743.0,
+      "file": "solutions/mval_IF_minL/mval2A_IF_solution.json",
+      "sha256": "056d8af861f47c9ab8ec4233a71f46f4716db191096094a1568b78b0a428f5ef"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval2B_IF",
+      "method": "DP_ng_main",
+      "objective": 736.0,
+      "file": "solutions/mval_IF_minL/mval2B_IF_solution.json",
+      "sha256": "76cb3c4767b7f3915b8501cd78c5d2d4536e684bd75590c675b7cb22ddefb567"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval2C_IF",
+      "method": "DP_ng_main",
+      "objective": 865.0,
+      "file": "solutions/mval_IF_minL/mval2C_IF_solution.json",
+      "sha256": "66ab8cbaf710c7bf33d5f98a15b93ed055404417b3fef6ffe99db1f9faf48cc2"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval3A_IF",
+      "method": "DP_ng_main",
+      "objective": 189.0,
+      "file": "solutions/mval_IF_minL/mval3A_IF_solution.json",
+      "sha256": "3f28850e15f93ef4f01da1c25db79801820934d926a231ebd92210aa289c74cc"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval3B_IF",
+      "method": "DP_ng_main",
+      "objective": 192.0,
+      "file": "solutions/mval_IF_minL/mval3B_IF_solution.json",
+      "sha256": "1fadf6af855fb2bc14720ddfe7be354f19c0ea70e1a1b3dc5974e2908537dc85"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval3C_IF",
+      "method": "DP_ng_main",
+      "objective": 164.0,
+      "file": "solutions/mval_IF_minL/mval3C_IF_solution.json",
+      "sha256": "fcc77ea683421e8e6482cdd7d9272e1dee92ee737775393dd92cb6c8f031aae0"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval4A_IF",
+      "method": "DP_ng_main",
+      "objective": 1060.0,
+      "file": "solutions/mval_IF_minL/mval4A_IF_solution.json",
+      "sha256": "900b23b48fb27605fae4f086b2c965fc7f0ad92f43039cfd9026a4731b86a7c0"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval4B_IF",
+      "method": "DP_ng_main",
+      "objective": 1133.0,
+      "file": "solutions/mval_IF_minL/mval4B_IF_solution.json",
+      "sha256": "415e9ee840850903397a63154f600538638466ee866ce2b95b23ef4b7d1934a4"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval4C_IF",
+      "method": "DP_ng_main",
+      "objective": 1089.0,
+      "file": "solutions/mval_IF_minL/mval4C_IF_solution.json",
+      "sha256": "cd04beed64d2e09fd800212dac57d8d6c89e4ee351d3a968ccd5c52e82191f24"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval4D_IF",
+      "method": "DP_ng_main",
+      "objective": 5735.0,
+      "file": "solutions/mval_IF_minL/mval4D_IF_solution.json",
+      "sha256": "05f926d63eab051b0b84f8fe3d8d7230e6a5273e01ce566a01d2e3744fd0d7f8"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval5A_IF",
+      "method": "DP_ng_main",
+      "objective": 1517.0,
+      "file": "solutions/mval_IF_minL/mval5A_IF_solution.json",
+      "sha256": "c78f03f653c7a431947c5e16d96a2924c1fbad02da5819647496ca8ac6c97dd5"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval5B_IF",
+      "method": "DP_ng_main",
+      "objective": 1443.0,
+      "file": "solutions/mval_IF_minL/mval5B_IF_solution.json",
+      "sha256": "833637201240cefed09adafea160eb8072de95d25329a7d34499a5348276e8ee"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval5C_IF",
+      "method": "DP_ng_main",
+      "objective": 1647.0,
+      "file": "solutions/mval_IF_minL/mval5C_IF_solution.json",
+      "sha256": "745e58bb84ec094843db58e28c3152d55a866784f72d0a4a81ee1bc3f4549196"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval5D_IF",
+      "method": "DP_ng_main",
+      "objective": 1629.0,
+      "file": "solutions/mval_IF_minL/mval5D_IF_solution.json",
+      "sha256": "cd72cdcd1036ac38e6458b0a75fb9835eced03bd9eab4d1dea872df3c9cbfba5"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval6A_IF",
+      "method": "DP_kC_main",
+      "objective": 434.0,
+      "file": "solutions/mval_IF_minL/mval6A_IF_solution.json",
+      "sha256": "df77ae2f90bdd4b986d781de72f54d082497eec11f59c9de679405371c3b4188"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval6B_IF",
+      "method": "DP_ng_main",
+      "objective": 498.0,
+      "file": "solutions/mval_IF_minL/mval6B_IF_solution.json",
+      "sha256": "15959734b361f49571b1f173fa8dc0ea8d48cedcb8ac59d8d80c575460d5cc0b"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval6C_IF",
+      "method": "DP_kC_main",
+      "objective": 423.0,
+      "file": "solutions/mval_IF_minL/mval6C_IF_solution.json",
+      "sha256": "42a6f1c243ec0f6ff0d7fb01e095e340da1b79bc895eba25a90a1f39bfa72ab4"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval7A_IF",
+      "method": "DP_ng_main",
+      "objective": 511.0,
+      "file": "solutions/mval_IF_minL/mval7A_IF_solution.json",
+      "sha256": "639f49c61c554150fa7d358f81030c387ab5d07e7033059c5ac4b7c57d171de6"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval7B_IF",
+      "method": "DP_ng_main",
+      "objective": 728.0,
+      "file": "solutions/mval_IF_minL/mval7B_IF_solution.json",
+      "sha256": "a33f830379debf5d4e28ca0d4949b9025c13896cad719b5dfcc5846748228ab9"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval7C_IF",
+      "method": "DP_ng_main",
+      "objective": 571.0,
+      "file": "solutions/mval_IF_minL/mval7C_IF_solution.json",
+      "sha256": "66c21298222d48be4316b4c2d4652850855a8820354f3adb7753d7f2c2d6d276"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval8A_IF",
+      "method": "DP_ng_main",
+      "objective": 963.0,
+      "file": "solutions/mval_IF_minL/mval8A_IF_solution.json",
+      "sha256": "219a307830d2cd7fe46fbc6a3d2011262d85a0fc2eb387b15b98580bcbb8ddff"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval8B_IF",
+      "method": "DP_ng_main",
+      "objective": 819.0,
+      "file": "solutions/mval_IF_minL/mval8B_IF_solution.json",
+      "sha256": "666a752166bb4b5f931a1260f4d0cc5767deeb3271a9e114c093e716ad0a9469"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval8C_IF",
+      "method": "DP_ng_main",
+      "objective": 845.0,
+      "file": "solutions/mval_IF_minL/mval8C_IF_solution.json",
+      "sha256": "297900548a4eb8518d3de55deb2d16f79cb9e102ab3e710f026f54e67b694b90"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval9A_IF",
+      "method": "DP_ng_main",
+      "objective": 963.0,
+      "file": "solutions/mval_IF_minL/mval9A_IF_solution.json",
+      "sha256": "0535cbe68500b2251588ef951c3c5a0daab12d3a3c8f3b430b0bfdc34d0b73cc"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval9B_IF",
+      "method": "DP_ng_main",
+      "objective": 752.0,
+      "file": "solutions/mval_IF_minL/mval9B_IF_solution.json",
+      "sha256": "fc7630f0b82e1694f2b9300d6268dce782690932fd8433ebf993650f714f19a0"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval9C_IF",
+      "method": "DP_ng_main",
+      "objective": 861.0,
+      "file": "solutions/mval_IF_minL/mval9C_IF_solution.json",
+      "sha256": "9270bb3e0a5c7c282c869ce26f09d435e25b61fa744caf52a237acebdacd8b22"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval9D_IF",
+      "method": "DP_kC_main",
+      "objective": 872.0,
+      "file": "solutions/mval_IF_minL/mval9D_IF_solution.json",
+      "sha256": "98feb4885719b89b50dfc81a6c11ccf7697ae4d89296e6ded986ab20cfe60f90"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval10A_IF",
+      "method": "DP_ng_main",
+      "objective": 1401.0,
+      "file": "solutions/mval_IF_minL/mval10A_IF_solution.json",
+      "sha256": "47720d1eab50a3183394dde51b9cc53186e724939574433a791af538b8be5d56"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval10B_IF",
+      "method": "DP_ng_main",
+      "objective": 1459.0,
+      "file": "solutions/mval_IF_minL/mval10B_IF_solution.json",
+      "sha256": "d37a8bac0009942cdde6160ac9bf5bfdd4a12796e6d63c809afb3e09b08ef26e"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval10C_IF",
+      "method": "DP_ng_main",
+      "objective": 1355.0,
+      "file": "solutions/mval_IF_minL/mval10C_IF_solution.json",
+      "sha256": "c90bc2f402ec041d652d5d2d745f1aa1b464aaab6d29d93a27c58e7c5ba8b25d"
+    },
+    {
+      "instance_id": "mval_IF_minL/mval10D_IF",
+      "method": "DP_kC_main",
+      "objective": 1081.0,
+      "file": "solutions/mval_IF_minL/mval10D_IF_solution.json",
+      "sha256": "9d1cbb946b3d8777295f5fd203874191ae7cb38a6c51dfbe04476e34d73287b1"
+    },
+    {
+      "instance_id": "Toy/Toy_Instance_1",
+      "method": "DP_kC_default",
+      "objective": 537.0,
+      "file": "solutions/Toy/Toy_Instance_1_solution.json",
+      "sha256": "2b150db121b7db71a696a423e89374cc37f4ec90af0864492deb75cc00cf8359"
+    }
+  ]
+}

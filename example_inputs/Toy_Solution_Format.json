@@ -1,0 +1,81 @@
+{
+  "_comments": {
+    "read_me": "Upload with Toy_Instance_Format.txt. This is a feasible BnP solution for the made-up illustrative instance.",
+    "format": "This _comments section is optional and ignored by the checker. Keep valid JSON: double quotes, no # or // comments, and no trailing commas.",
+    "nodes": "Each [u, v] pair means travel from u to v. Use the transformed depot 0 and IFs 14 and 15; road-node numbers are unchanged.",
+    "routes": "One object per used route, with a unique name and lambda set to 1. Each route starts and ends at the depot and returns empty after its final IF visit.",
+    "serviced": "List service pairs in REVERSE service order, as in BnP exports: services A, B, C are listed C, B, A. IF-entry pairs may also appear here; they mean unloading, not service of a required link.",
+    "deadhead": "List every traversal without service, including repeated pairs and depot/IF connectors. Order is not used. Do not list a traversal here if it is already included in serviced.",
+    "costs": "cost is the route cost; objective is the total. Both are optional but checked when present. Include unloading cost for every IF entry. Update or remove these values when editing routes.",
+    "constraints": "The instance file supplies capacity, duration and any fleet bound. Every required link must be serviced exactly once across all routes."
+  },
+  "instance": "Toy_Instance_Format",
+  "objective": 537,
+  "routes": [
+    {
+      "name": "Route 1",
+      "lambda": 1,
+      "cost": 239,
+      "serviced": [
+        [5, 1],
+        [4, 10],
+        [11, 4],
+        [11, 15],
+        [10, 5],
+        [2, 3]
+      ],
+      "deadhead": [
+        [1, 2],
+        [2, 7],
+        [7, 14],
+        [14, 7],
+        [7, 2],
+        [2, 3],
+        [3, 1],
+        [1, 0],
+        [10, 5],
+        [15, 11],
+        [10, 11],
+        [5, 10],
+        [6, 10],
+        [3, 6],
+        [0, 1],
+        [1, 2]
+      ]
+    },
+    {
+      "name": "Route 2",
+      "lambda": 1,
+      "cost": 298,
+      "serviced": [
+        [6, 2],
+        [11, 12],
+        [11, 15],
+        [12, 13],
+        [8, 12],
+        [9, 8],
+        [13, 9],
+        [11, 13],
+        [11, 15],
+        [6, 10],
+        [3, 6],
+        [1, 3]
+      ],
+      "deadhead": [
+        [13, 11],
+        [15, 11],
+        [12, 6],
+        [2, 7],
+        [7, 14],
+        [14, 7],
+        [7, 2],
+        [2, 3],
+        [3, 1],
+        [1, 0],
+        [15, 11],
+        [10, 11],
+        [0, 1]
+      ]
+    }
+  ]
+}

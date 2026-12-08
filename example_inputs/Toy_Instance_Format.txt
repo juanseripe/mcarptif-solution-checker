@@ -1,0 +1,67 @@
+# ILLUSTRATIVE INSTANCE — upload format example
+# A made-up instance for demonstration, not a published benchmark.
+# Upload this file with Toy_Solution_Format.json to try the example.
+# To create your own instance, replace the data and update all counts.
+# Lines beginning with # are comments; save as .txt or .dat.
+
+# Nodes are numbered 1 to NODES here (0 to NODES-1 is also supported).
+# Link counts must match the four lists below.
+NAME : Toy_Instance_Format
+NODES : 13
+REQ_EDGES : 10
+NOREQ_EDGES : 3
+REQ_ARCS : 5
+NOREQ_ARCS : 5
+
+# Maximum load between IF visits.
+CAPACITY : 35
+# Unloading cost: added to cost and duration once per IF entry.
+DUMPING_COST : 0
+# Maximum duration of each complete depot-to-depot route.
+MAX_TRIP : 300
+
+# Fleet size is unbounded when VEHICLES is omitted.
+# To impose a bound, uncomment and edit the following line:
+# VEHICLES : 2
+
+# EDGES allow travel in both directions; ARCS only from the first node to the second.
+# Required links must be serviced exactly once across the solution.
+# trav_cost: deadheading cost. serv_cost: total cost when servicing (not a surcharge).
+# demand: load collected when servicing.
+LIST_REQ_EDGES :
+(1,3)  serv_cost 19  trav_cost 7  demand 12
+(2,6)  serv_cost 16  trav_cost 8  demand 8
+(3,6)  serv_cost 14  trav_cost 11  demand 3
+(4,11)  serv_cost 46  trav_cost 30  demand 16
+(5,10)  serv_cost 14  trav_cost 3  demand 11
+(6,10)  serv_cost 27  trav_cost 13  demand 14
+(8,9)  serv_cost 19  trav_cost 18  demand 1
+(8,12)  serv_cost 26  trav_cost 21  demand 5
+(11,13)  serv_cost 13  trav_cost 12  demand 1
+(12,13)  serv_cost 28  trav_cost 14  demand 14
+
+LIST_NOREQ_EDGES :
+(2,7)  trav_cost 9
+(4,5)  trav_cost 11
+(6,12)  trav_cost 17
+
+LIST_REQ_ARCS :
+(5,1)  serv_cost 20  trav_cost 19  demand 1
+(2,3)  serv_cost 29  trav_cost 16  demand 13
+(4,10)  serv_cost 34  trav_cost 26  demand 8
+(11,12)  serv_cost 34  trav_cost 19  demand 15
+(13,9)  serv_cost 17  trav_cost 8  demand 9
+
+LIST_NOREQ_ARCS :
+(1,2)  trav_cost 5
+(1,4)  trav_cost 10
+(2,8)  trav_cost 14
+(7,9)  trav_cost 30
+(10,11)  trav_cost 15
+
+# Original road locations of the depot and intermediate facilities (IFs).
+# The checker creates separate facility nodes: depot 0 at node 1,
+# IF 14 at node 7, and IF 15 at node 11. The matching solution uses 0, 14, 15.
+# All original road-node numbers stay unchanged.
+DEPOT : 1
+DUMPING_SITES : 7,11
