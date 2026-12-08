@@ -1,6 +1,6 @@
 # MCARPTIF Solution Checker
 
-Companion code, instances, and solutions for the **upcoming Riveros et al. paper** (not yet published).
+This repository provides the **solution checker, newly generated instances, and obtained solutions** accompanying the **upcoming Riveros et al. paper** (not yet published). It does **not** include the BnPnC algorithm developed in the paper.
 
 **[Open the online checker](https://juanseripe-mcarptif-checker.share.connect.posit.cloud/)** · **[Browse the instances](library/instances)** · **[Browse the solutions](library/solutions)**
 
